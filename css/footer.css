@@ -6,7 +6,7 @@
 
 .footer-container {
   display: flex;
-  align-items: baseline;
+  align-items: flex-start;
 }
 
 /* Відступ між блоками задається горизонтальним margin на info-блоці */
