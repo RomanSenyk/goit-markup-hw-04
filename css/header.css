@@ -11,14 +11,13 @@
   align-items: center;
 }
 
+.header-container > .logo {
+  margin-right: 76px;
+}
+
 .header-nav {
   display: flex;
   align-items: center;
-}
-
-.header-logo {
-  margin-right: 76px;
-  color: #2e2f42;
 }
 
 .nav-list {
@@ -29,8 +28,7 @@
 .nav-link {
   position: relative;
   display: block;
-  padding-top: 24px;
-  padding-bottom: 24px;
+  padding: 24px 0;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -44,7 +42,6 @@
   color: #404bbf;
 }
 
-/* Підкреслення посилання через псевдоелемент */
 .nav-link.active {
   color: #404bbf;
 }
@@ -60,20 +57,19 @@
   border-radius: 2px;
 }
 
-.header-contacts {
-  font-style: normal;
+.header-address {
   margin-left: auto;
+  font-style: normal;
 }
 
-.contacts-list {
+.address-list {
   display: flex;
   gap: 40px;
 }
 
-.contacts-link {
+.address-link {
   display: block;
-  padding-top: 24px;
-  padding-bottom: 24px;
+  padding: 24px 0;
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
@@ -81,7 +77,7 @@
   transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.contacts-link:hover,
-.contacts-link:focus {
+.address-link:hover,
+.address-link:focus {
   color: #404bbf;
 }
